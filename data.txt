@@ -1,2 +1,2 @@
-Norbert Sypek
+Norbert Sypek 
 IP Hosta: 192.168.1.10
